@@ -1,0 +1,122 @@
+[
+  {
+    "id": 7,
+    "name": "Kashmir",
+    "location": "India",
+    "description": "Experience beautiful valleys, snow-covered mountains and Dal Lake.",
+    "price": 18000,
+    "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=700"
+  },
+  {
+    "id": 8,
+    "name": "Singapore",
+    "location": "Singapore",
+    "description": "Explore modern attractions, beautiful gardens and city life.",
+    "price": 45000,
+    "image": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=700"
+  },
+  {
+    "id": 9,
+    "name": "Tokyo",
+    "location": "Japan",
+    "description": "Discover Japanese culture, technology and beautiful city attractions.",
+    "price": 70000,
+    "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=700"
+  },
+  {
+    "id": 10,
+    "name": "Cappadocia",
+    "location": "Turkey",
+    "description": "Enjoy magical hot air balloon rides and unique landscapes.",
+    "price": 60000,
+    "image": "https://images.unsplash.com/photo-1570939274717-7eda259b50ed?w=700"
+  },
+  {
+    "id": 11,
+    "name": "Manali",
+    "location": "India",
+    "description": "Explore mountain views, snowfall and exciting adventures.",
+    "price": 15000,
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=700"
+  },
+  {
+    "id": 12,
+    "name": "Thailand",
+    "location": "Thailand",
+    "description": "Discover tropical beaches, islands and vibrant nightlife.",
+    "price": 30000,
+    "image": "https://images.unsplash.com/photo-1528181304800-259b08848526?w=700"
+  },
+  {
+    "id": 1,
+    "name": "Bali",
+    "location": "Indonesia",
+    "description": "Enjoy beautiful beaches, temples and tropical adventures.",
+    "price": 25000,
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700"
+  },
+  {
+    "id": 2,
+    "name": "Paris",
+    "location": "France",
+    "description": "Discover the Eiffel Tower, art and romantic streets.",
+    "price": 55000,
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700"
+  },
+  {
+    "id": 3,
+    "name": "Switzerland",
+    "location": "Europe",
+    "description": "Explore beautiful mountains and snowy landscapes.",
+    "price": 65000,
+    "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=700"
+  },
+  {
+    "id": 4,
+    "name": "Maldives",
+    "location": "Indian Ocean",
+    "description": "Relax on beautiful beaches and enjoy island life.",
+    "price": 40000,
+    "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=700"
+  },
+  {
+    "id": 5,
+    "name": "Dubai",
+    "location": "United Arab Emirates",
+    "description": "Experience luxury shopping and amazing architecture.",
+    "price": 35000,
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=700"
+  },
+  {
+    "id": 6,
+    "name": "Goa",
+    "location": "India",
+    "description": "Enjoy beaches, water sports and beautiful sunsets.",
+    "price": 12000,
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=700"
+  },
+  {
+    "id": 1,
+    "name": "Bali Adventure Package",
+    "description": "Enjoy beaches, temples and beautiful landscapes in Bali.",
+    "duration": "5 Days / 4 Nights",
+    "price": 25000,
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4"
+  },
+  {
+    "id": 2,
+    "name": "Paris Holiday Package",
+    "description": "Explore the Eiffel Tower and romantic streets of Paris.",
+    "duration": "6 Days / 5 Nights",
+    "price": 55000,
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+  },
+  {
+    "id": 3,
+    "name": "Goa Beach Package",
+    "description": "Relax on beautiful beaches and enjoy Goa's atmosphere.",
+    "duration": "3 Days / 2 Nights",
+    "price": 12000,
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2"
+  }
+]

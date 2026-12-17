@@ -1,0 +1,121 @@
+
+/* =====================================
+   TRIPORA - OCEAN BREEZE FOOTER
+===================================== */
+
+.footer {
+  position: relative;
+  width: 100%;
+  margin-top: 70px;
+  padding: 55px 20px 25px;
+
+  background: linear-gradient(135deg, #123b43, #0d6665);
+  color: #e6f7f5;
+
+  text-align: center;
+  overflow: hidden;
+}
+
+/* FOOTER TITLE */
+
+.footer h2 {
+  margin: 0 0 15px;
+
+  color: #5eead4;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 1px;
+
+  transition: 0.3s ease;
+}
+
+.footer h2:hover {
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* DESCRIPTION */
+
+.footer p {
+  margin: 12px 0;
+  color: #c6e9e6;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* FOOTER LINKS */
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px 30px;
+
+  margin: 30px 0;
+}
+
+.footer-links span {
+  position: relative;
+
+  color: #e6f7f5;
+  font-size: 15px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-links span:hover {
+  color: #5eead4;
+  transform: translateY(-3px);
+  text-decoration: none;
+}
+.footer-links a {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+/* COPYRIGHT */
+
+.footer .copyright {
+  max-width: 1200px;
+  margin: 30px auto 0;
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(207, 250, 244, 0.2);
+
+  color: #a9cfcb;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 45px 18px 22px;
+    margin-top: 50px;
+  }
+
+  .footer h2 {
+    font-size: 26px;
+  }
+
+  .footer p {
+    font-size: 14px;
+  }
+
+  .footer-links {
+    gap: 15px 20px;
+    margin: 25px 0;
+  }
+
+  .footer-links span {
+    font-size: 14px;
+  }
+
+  .footer .copyright {
+    font-size: 12px;
+  }
+}

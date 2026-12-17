@@ -1,0 +1,160 @@
+
+/* =====================================
+   TRIPORA - OCEAN BREEZE HEADER
+===================================== */
+
+.header {
+  width: 100%;
+  min-height: 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+
+  background: #ffffff;
+  border-bottom: 1px solid #dceeed;
+  box-shadow: 0 4px 18px rgba(22, 70, 75, 0.08);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #164e55;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+
+   
+
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+
+  color: #0d9488;
+  transform: translateY(-2px);
+  border-radius: 9px;
+  background-color: #b7106b;
+}
+
+.logo .logo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 49px;
+  height: 42px;
+
+  border-radius: 13px;
+  background: linear-gradient(135deg, #b7106b, #0d9488);
+
+  color: white;
+  font-size: 23px;
+  margin-right: 0;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar a {
+  position: relative;
+  padding: 10px 15px;
+
+  color: #365b60;
+  font-size: 15px;
+  font-weight: 600;
+
+  text-decoration: none;
+  border-radius: 9px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #08766e;
+  background: #e8f8f6;
+}
+
+/* ACTIVE NAVIGATION */
+
+.navbar a:focus-visible {
+  outline: 2px solid #0d9488;
+  outline-offset: 3px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .header {
+    padding: 18px 4%;
+  }
+
+  .navbar {
+    gap: 5px;
+  }
+
+  .navbar a {
+    padding: 9px 10px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px 15px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .navbar a {
+    padding: 8px 11px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .navbar {
+    gap: 4px;
+  }
+
+  .navbar a {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+
+
+.navbar a {
+  text-decoration: none;
+  transition: 0.33s ease-out;
+}
+
+.navbar a.active {
+  color: #9670c5;
+  font-weight: 700;
+  border-bottom: 2px solid #9670c5;
+  padding-bottom: 5px;
+}

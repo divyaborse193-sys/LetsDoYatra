@@ -1,0 +1,143 @@
+
+/* General page styling */
+.destinations-page,
+.packages-page {
+  padding: 40px 6%;
+  text-align: center;
+}
+
+.destinations-page h1,
+.packages-page h1 {
+  font-size: 32px;
+  color: #17324d;
+  margin-bottom: 10px;
+}
+
+.destinations-page > p,
+.packages-page > p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Destination grid */
+.destination-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Package grid - controlled card width */
+.package-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 280px));
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Cards */
+.destination-card,
+.package-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.destination-card:hover,
+.package-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Destination images */
+.destination-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Package images */
+.package-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Card information */
+.destination-info,
+.package-info {
+  padding: 18px;
+}
+
+.destination-info h3,
+.package-info h3 {
+  font-size: 21px;
+  color: #17324d;
+  margin-bottom: 10px;
+}
+
+.destination-info p,
+.package-info p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.destination-info h4,
+.package-info h4 {
+  color: #07845b;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .destinations-page,
+  .packages-page {
+    padding: 25px 15px;
+  }
+
+  .destinations-page h1,
+  .packages-page h1 {
+    font-size: 26px;
+  }
+
+  .destination-list,
+  .package-list {
+    grid-template-columns: 1fr;
+  }
+
+  .package-card {
+    max-width: 100%;
+  }
+}
+
+.package-list {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.package-card {
+  width: 280px !important;
+  flex: 0 0 280px;
+}
+
+.package-image {
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+}
+
+.package-image img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
